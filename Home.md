@@ -1,11 +1,11 @@
-# Bienvenue sur le wiki de l'engine de pixel PXEG !
+# Welcome to the PXEG Pixel Engine Wiki!
 
-Le PXEG est un moteur de pixel pour C et C++ basé sur la bibliothèque SDL2. Il s'agit d'une bibliothèque simple qui permet de dessiner des pixels à l'écran. Elle est facile à utiliser, légère et rapide.
+PXEG is a pixel engine for C and C++ based on the SDL2 library. This is a simple library for drawing pixels on the screen. It is easy to use, light and fast.
 
-Dans ce wiki, vous trouverez toute la documentation nécessaire pour commencer à utiliser PXEG dans vos projets. Vous y trouverez des guides, des tutoriels et des exemples pour vous aider à comprendre comment utiliser PXEG pour réaliser vos propres projets.
+In this wiki you will find all the necessary documentation to start using PXEG in your projects. Here you'll find guides, tutorials, and examples to help you understand how to use PXEG to build your own projects.
 
-Si vous êtes intéressé à contribuer à PXEG, vous pouvez consulter la page "Contribuer" pour savoir comment faire. Nous sommes toujours à la recherche de nouvelles idées et de nouvelles fonctionnalités pour améliorer PXEG.
+If you are interested in contributing to PXEG, you can check out the "Contribute" page to find out how. We are always looking for new ideas and new features to improve PXEG.
 
-N'hésitez pas à explorer le wiki pour en savoir plus sur PXEG et comment l'utiliser dans vos projets. Si vous avez des questions ou des commentaires, n'hésitez pas à les partager sur la page de discussion ou à contacter l'auteur du projet.
+Feel free to explore the wiki to learn more about PXEG and how to use it in your projects. If you have any questions or comments, feel free to share them on the talk page or contact the project author.
 
-Merci d'utiliser PXEG et bonne création !
+Thank you for using PXEG and happy creating!
